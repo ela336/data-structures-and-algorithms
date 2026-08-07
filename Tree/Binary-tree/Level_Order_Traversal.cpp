@@ -9,7 +9,7 @@ Time Complexity: O(N)
 
 
 Approach:
-- Use a queue for BFS.
+- Use a queue .
 - Push the root node.
 - Visit nodes level by level.
 - Push left child first, then right child.
