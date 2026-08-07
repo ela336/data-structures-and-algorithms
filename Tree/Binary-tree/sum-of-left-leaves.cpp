@@ -11,7 +11,7 @@ Difficulty:Easy
 Approach:
 - Use a recursive sum function
 - Visit nodes.
-- if it is root node then return the function
+- if the node is nulle then return the function
 - checked if the node has left node.
 - then checked  if the left  node is leave node  then increase total with the value of leave node
 -retrun the total from the funtion;
